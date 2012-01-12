@@ -18,8 +18,8 @@ A more exhaustive check will ensure that the package can be used by an applicati
 
     $ mkdir passport-google-oauth-test
     $ cd passport-google-oauth-test
-    $ cp -R ../passport-google-oauth/examples/login login
-    $ cd login
+    $ cp -R ../passport-google-oauth/examples/oauth oauth
+    $ cd oauth
     $ npm install ../../passport-google-oauth
     $ npm install
     $ node app.js
